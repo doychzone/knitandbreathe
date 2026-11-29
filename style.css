@@ -7,3 +7,17 @@
 .brand-logo{display:block;line-height:0}.brand-logo img{display:block;width:320px;max-width:100%;height:auto}header{gap:25px}header nav{gap:24px}@media(max-width:800px){.brand-logo img{width:240px}}
 
 .hero-art>img{object-position:center top}
+
+header{justify-content:flex-start}
+header nav{margin-left:auto}
+.follow-links{display:inline-flex;align-items:center;gap:18px;flex-wrap:wrap}
+.follow-links a{display:inline-flex;align-items:center;gap:8px;font-size:13px;white-space:nowrap;min-height:44px}
+.follow-links a svg{display:block;flex-shrink:0}
+.follow-links a:hover{color:var(--rose)}
+.contact{text-align:center;padding:70px 20px 100px;max-width:760px;margin:auto}
+.contact h2{margin-bottom:16px}
+.contact a{display:inline-block;font-size:18px;border-bottom:1px solid #aa9f91;padding-bottom:5px}
+.contact a:hover{color:var(--rose)}
+nav a{white-space:nowrap}
+@media(max-width:1279px){header{flex-wrap:wrap;justify-content:space-between}header nav{display:none;width:100%;padding-top:25px;gap:20px;flex-wrap:wrap;margin-left:0;order:4}header nav.open{display:flex}header .menu{display:block;border:1px solid #ccc;background:none;padding:7px 12px;font-size:13px;order:2}header .brand{order:1}.follow-links{order:3;width:100%;justify-content:center}header nav{order:4}}
+@media(max-width:800px){header{justify-content:space-between}.contact{padding:50px 25px 70px}}
