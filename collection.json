@@ -28,14 +28,6 @@
     ]
   },
   {
-    "id": "pink-top",
-    "title": "Summer in pink",
-    "category": "Sweaters & cardigans",
-    "photos": [
-      26
-    ]
-  },
-  {
     "id": "lavender-cardigan",
     "title": "Lavender crochet cardigan",
     "category": "Sweaters & cardigans",
@@ -462,7 +454,7 @@
   },
   {
     "id": "grey-cabled-beret",
-    "title": "Grey cabled beret",
+    "title": "Grey beret",
     "category": "Hats & socks",
     "photos": [
       112,
