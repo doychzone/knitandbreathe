@@ -429,7 +429,7 @@
   },
   {
     "id": "striped-cat",
-    "title": "A little striped cat",
+    "title": "Felix",
     "category": "Little creations",
     "photos": [
       107
@@ -437,7 +437,7 @@
   },
   {
     "id": "grey-hippo",
-    "title": "A little grey hippo",
+    "title": "Fiona",
     "category": "Little creations",
     "photos": [
       108
@@ -449,6 +449,51 @@
     "category": "Bags",
     "photos": [
       109
+    ]
+  },
+  {
+    "id": "grey-lace-shawl",
+    "title": "Grey lace shawl",
+    "category": "Shawls & scarves",
+    "photos": [
+      110,
+      111
+    ]
+  },
+  {
+    "id": "grey-cabled-beret",
+    "title": "Grey cabled beret",
+    "category": "Hats & socks",
+    "photos": [
+      112,
+      113
+    ]
+  },
+  {
+    "id": "coral-violet-shawl",
+    "title": "Coral & violet shawl",
+    "category": "Shawls & scarves",
+    "photos": [
+      114,
+      115,
+      116
+    ]
+  },
+  {
+    "id": "purple-ombre-shawl",
+    "title": "Purple ombre shawl",
+    "category": "Shawls & scarves",
+    "photos": [
+      117,
+      118
+    ]
+  },
+  {
+    "id": "red-knitted-socks",
+    "title": "Red knitted socks",
+    "category": "Hats & socks",
+    "photos": [
+      119
     ]
   }
 ]
