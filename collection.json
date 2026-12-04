@@ -385,5 +385,70 @@
       27,
       66
     ]
+  },
+  {
+    "id": "dark-headband",
+    "title": "Dark ribbed headband",
+    "category": "Hats & socks",
+    "photos": [
+      101
+    ]
+  },
+  {
+    "id": "orange-headband",
+    "title": "Orange ribbed headband",
+    "category": "Hats & socks",
+    "photos": [
+      102
+    ]
+  },
+  {
+    "id": "speckled-beanie",
+    "title": "Speckled seafoam beanie",
+    "category": "Hats & socks",
+    "photos": [
+      103,
+      104
+    ]
+  },
+  {
+    "id": "speckled-socks",
+    "title": "Speckled aqua socks",
+    "category": "Hats & socks",
+    "photos": [
+      105
+    ]
+  },
+  {
+    "id": "grey-dog",
+    "title": "A little grey dog",
+    "category": "Little creations",
+    "photos": [
+      106
+    ]
+  },
+  {
+    "id": "striped-cat",
+    "title": "A little striped cat",
+    "category": "Little creations",
+    "photos": [
+      107
+    ]
+  },
+  {
+    "id": "grey-hippo",
+    "title": "A little grey hippo",
+    "category": "Little creations",
+    "photos": [
+      108
+    ]
+  },
+  {
+    "id": "rose-clutch",
+    "title": "Mustard clutch with a rose",
+    "category": "Bags",
+    "photos": [
+      109
+    ]
   }
 ]
