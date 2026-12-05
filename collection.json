@@ -487,5 +487,16 @@
     "photos": [
       119
     ]
+  },
+  {
+    "id": "mohair-vest",
+    "title": "Lilac mohair vest",
+    "category": "Sweaters & cardigans",
+    "photos": [
+      120,
+      121,
+      122
+    ],
+    "note": "Made from 100% kid mohair"
   }
 ]
